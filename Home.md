@@ -5,7 +5,7 @@
 
 
       
-## Some notes on Spatial Data in R
+### Some notes on Spatial Data in R
 If you have not worked with spatial data in R before, there are a couple things to know before hand.
 The packages the Ameriflux_SpatialDataExtraction requires at a minimum are:
 [raster](http://cran.r-project.org/web/packages/raster/index.html),
